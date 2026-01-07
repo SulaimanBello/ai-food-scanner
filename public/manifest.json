@@ -1,0 +1,56 @@
+{
+    "name": "NutriScan AI",
+    "short_name": "NutriScan",
+    "description": "AI-powered food scanner for instant nutritional information",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#0a0a0c",
+    "theme_color": "#0a0a0c",
+    "orientation": "portrait",
+    "icons": [
+        {
+            "src": "/icons/icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "any maskable"
+        },
+        {
+            "src": "/icons/icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "any maskable"
+        }
+    ],
+    "categories": [
+        "health",
+        "food",
+        "utilities"
+    ],
+    "screenshots": [],
+    "shortcuts": [
+        {
+            "name": "Scan Food",
+            "short_name": "Scan",
+            "description": "Open camera to scan food",
+            "url": "/?mode=food",
+            "icons": [
+                {
+                    "src": "/icons/scan-food.png",
+                    "sizes": "96x96"
+                }
+            ]
+        },
+        {
+            "name": "Scan Barcode",
+            "short_name": "Barcode",
+            "description": "Open barcode scanner",
+            "url": "/?mode=barcode",
+            "icons": [
+                {
+                    "src": "/icons/scan-barcode.png",
+                    "sizes": "96x96"
+                }
+            ]
+        }
+    ]
+}
